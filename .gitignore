@@ -1,0 +1,20 @@
+﻿# Dependensi & hasil build
+node_modules/
+.next/
+out/
+
+# Rahasia (API key) - JANGAN di-commit
+.env
+.env*.local
+
+# Data pribadi, catatan internal, file besar & materi pihak lain - JANGAN di-upload
+data_asli/
+pembekalan_pitching/
+referensi_brosur/
+pitch_deck/
+docs/
+.github/copilot-instructions.md
+
+# Sistem
+.DS_Store
+Thumbs.db

@@ -1,0 +1,4 @@
+﻿Model 3D di folder ini berasal dari Kenney (www.kenney.nl), lisensi CC0 1.0 (domain publik):
+- characters/: "Mini Characters" 2.0 — https://kenney.nl/assets/mini-characters
+- furniture/:  "Furniture Kit" — https://kenney.nl/assets/furniture-kit
+Bebas dipakai untuk keperluan pribadi, pendidikan, dan komersial. Kredit tidak wajib.
